@@ -13,6 +13,10 @@
 	border: 0px solid black;
 }
 
+.extra {
+    display: none;
+}
+
 div {
 	border-radius: 0px;
 }
